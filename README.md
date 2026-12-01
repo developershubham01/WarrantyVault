@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ WarrantyVault
+#  WarrantyVault
 
 **Your purchases. Your warranties. One secure place.**
 
