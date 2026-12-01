@@ -1,0 +1,17 @@
+name = "warranty-vault-backend"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+# 1. Cloudflare D1 Database Binding
+# After running `npm run d1:create`, paste your database_id below:
+[[d1_databases]]
+binding = "DB"
+database_name = "warranty-vault-db"
+database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+
+# 2. Cloudflare R2 Storage Bucket Binding (Optional for receipt photos)
+# After running `wrangler r2 bucket create warranty-vault-files`:
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "warranty-vault-files"
+
